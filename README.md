@@ -89,4 +89,4 @@ encoded_dataset.csv
 ## Author
 
 Madhav V Menon
-Data Science & AI Internship Project
+Data Science & Analytic Internship Project
